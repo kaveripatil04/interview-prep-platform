@@ -1,10 +1,6 @@
-\# Interview Preparation Platform
-
-
+\#Interview Preparation Platform
 
 A web app to practise interview questions by topic.
-
-
 
 \## Features
 
@@ -16,13 +12,9 @@ A web app to practise interview questions by topic.
 
 \- Add new questions
 
-
-
-\## Tech Stack
+\##Tech Stack
 
 React, Spring Boot, Spring Data JPA, MySQL
-
-
 
 \## How to Run
 
@@ -32,11 +24,9 @@ React, Spring Boot, Spring Data JPA, MySQL
 
 3\. In the frontend folder, run npm install and npm run dev.
 
+\##Database
 
-
-\## Database
-
-```sql
+sql
 
 CREATE DATABASE interview\_prep;
 
@@ -79,6 +69,4 @@ CREATE TABLE answers (
 &#x20; FOREIGN KEY (question\_id) REFERENCES questions(id)
 
 );
-
-```
 
